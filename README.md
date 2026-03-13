@@ -23,15 +23,14 @@ The site blends cinematic visual assets with interactive typography and smooth m
 
 ---
 
-## Technical Stack
+## Tech Stack
 
-- **Framework**: Next.js (App Router)
-- **Styling**: Tailwind CSS
-- **Animation**: Framer Motion
-- **Smooth Scroll**: Lenis Scroll
-- **Icons**: Lucide React
-- **Typography**: Outfit (Google Fonts)
-- **Assets**: Multi-frame image sequences rendered via HTML5 Canvas
+| Category | Technologies |
+| --- | --- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white) |
+| **Animation** | ![Canvas](https://img.shields.io/badge/HTML5_Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Lenis](https://img.shields.io/badge/Lenis_Scroll-black?style=for-the-badge) |
+| **Tools** | ![Lucide](https://img.shields.io/badge/Lucide_Icons-black?style=for-the-badge&logo=lucide) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) |
 
 ---
 
